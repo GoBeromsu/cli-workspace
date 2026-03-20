@@ -1,0 +1,9 @@
+[submodule "zotero-cli"]
+	path = zotero-cli
+	url = https://github.com/GoBeromsu/zotero-cli.git
+[submodule "devonthink cli"]
+	path = devonthink cli
+	url = https://github.com/GoBeromsu/devonthink-cli.git
+[submodule "eagle-cli"]
+	path = eagle-cli
+	url = https://github.com/GoBeromsu/eagle-cli.git

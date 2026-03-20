@@ -1,0 +1,25 @@
+{
+  "name": "cli-boiler-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Boilerplate template for CLI tools with Clean Architecture.",
+  "type": "module",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm lint && pnpm test",
+    "sync:check": "node ./scripts/sync-to-clis.mjs --check",
+    "sync:apply": "node ./scripts/sync-to-clis.mjs --apply"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.0.0"
+  }
+}
